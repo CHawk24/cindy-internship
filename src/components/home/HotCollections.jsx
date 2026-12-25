@@ -77,7 +77,7 @@ const HotCollections = () => {
                       <img className="lazy pp-coll-skeleton" alt="" />
                       <i className="nft_coll_pp-i-skeleton fa fa-check"></i>
                     </div>
-                    
+
                     <div className="nft_coll_info-skeleton">
                       <h4 className="author_name-skeleton"></h4>
                       <span className="erc-code--skeleton"></span>
